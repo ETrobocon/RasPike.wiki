@@ -23,7 +23,8 @@ https://www.realvnc.com/en/connect/download/viewer/
 1. ダウンロードした、インストーラーを実行してください。
 1. PC画面左下の「スタート」をクリックし「RealVNC」内の「VNCViewer」をクリックしてください。
 1. VNC Viewerの画面が起動すれば、インストールは終了です。
-        
+<br><br>
+
 ### ・SPIKEアプリのインストール<br>
 SPIKEのファームウェアを最新にするために、SPIKEアプリをインストールします。
 
@@ -36,29 +37,21 @@ SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のア�
 ※この資料作成時では、ver2.0.4が最新バージョンです。
 1. ダウンロードした、インストーラーを実行してください。
 1. SPIKEアプリが起動すれば、インストールは終了です。
-        
-    ・Visual Studio Code
-        SPIKEに、HackSPi用のPythonプログラムを書き込むためにインストールし、SPIKE用のプラグインをインストールします。
-        この後に記載する、Mu Editorを利用する場合には、インストールは不要です。
+<br><br>
 
-        1.以下のURLにアクセスしてください。
-            https://code.visualstudio.com/
-        2.Windows用のインストーラーをダウンロードしてください。
-            ※この資料作成時では、ver1.65.2が最新バージョンです。
-        3.ダウンロードした、インストーラーを実行してください。
-        4.Visual Studio Codeが起動します。
-        5.SPIKE用のプラグインをインストールするために、Extensionアイコンをクリックします。
-        6.検索バーに、”SPIKE”と入力して、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”を選択します。
-        7.installボタンを押して、インストールしてください。
-        8.Extensions のInstalledに、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”が表示されていれば、インストールは終了です。
+### ・Visual Studio Code
+SPIKEに、HackSPi用のPythonプログラムを書き込むためにインストールし、SPIKE用のプラグインをインストールします。<br>
+この後に記載する、Mu Editorを利用する場合には、インストールは不要です。
 
-    ・Mu Editor
-        SIKEに、HackSPi用のPythonプログラムを書き込むために、Mu Editorをインストールします。
-        上記に記載してある、Visual Studio Codeを利用する場合には、インストールは不要です。
+1. 以下のURLにアクセスしてください。<br>
+https://code.visualstudio.com/
+1. Windows用のインストーラーをダウンロードしてください。<br>
+※この資料作成時では、ver1.65.2が最新バージョンです。
+1. ダウンロードした、インストーラーを実行してください。
+1. Visual Studio Codeが起動します。
+1. SPIKE用のプラグインをインストールするために、Extensionアイコンをクリックします。
+1. 検索バーに、”SPIKE”と入力して、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”を選択します。
+1. installボタンを押して、インストールしてください。
+1. Extensions のInstalledに、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”が表示されていれば、インストールは終了です。
+<br><br>
 
-        1.以下のURLにアクセスしてください。
-            https://codewith.mu/
-        2.Windows用のインストーラーをダウンロードしてください。
-            ※この資料作成時では、ver1.1.1が最新バージョンです。
-        3.ダウンロードした、インストーラーを実行してください。
-        4.Mu Editorが起動すれば、インストールは終了です。（最初の起動には少々時間がかかります。）
