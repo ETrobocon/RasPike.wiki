@@ -6,7 +6,7 @@
 ![RasPike構成](https://user-images.githubusercontent.com/5668197/158397962-09574f8a-19c1-41c0-b276-e1f98f1c406d.png)
 
 　環境構築では、インターネット経由で設定する部分があります。プロキシ経由しない環境をご用意いただくか、ネットワーク管理者等に確認し、Raspberry Pi側に設定してください。
-
+<br><br>
 
 ## 2．全体の流れ
 1. PC側に必要なソフトウェアをインストールします。（PC環境構築）
@@ -14,6 +14,6 @@
 1. SPIKE側の環境を構築します。（SPIKE環境構築）
 1. Raspberry Piと、SPIKEを接続させます。（Raspberry Piと、SPIKEの接続）
 1. 動作確認します。（動作確認）
-
+<br><br>
 
 ## 3．よくある質問
