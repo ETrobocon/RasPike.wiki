@@ -55,3 +55,14 @@ https://code.visualstudio.com/
 1. Extensions のInstalledに、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”が表示されていれば、インストールは終了です。
 <br><br>
 
+### ・Mu Editor
+SIKEに、HackSPi用のPythonプログラムを書き込むために、Mu Editorをインストールします。<br>
+上記に記載してある、Visual Studio Codeを利用する場合には、インストールは不要です。
+
+1. 以下のURLにアクセスしてください。<br>
+https://codewith.mu/
+1. Windows用のインストーラーをダウンロードしてください。<br>
+※この資料作成時では、ver1.1.1が最新バージョンです。
+1. ダウンロードした、インストーラーを実行してください。
+1. Mu Editorが起動すれば、インストールは終了です。（最初の起動には少々時間がかかります。）
+<br><br>
