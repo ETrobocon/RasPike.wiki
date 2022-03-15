@@ -24,18 +24,18 @@ https://www.realvnc.com/en/connect/download/viewer/
 1. PC画面左下の「スタート」をクリックし「RealVNC」内の「VNCViewer」をクリックしてください。
 1. VNC Viewerの画面が起動すれば、インストールは終了です。
         
-    ・SPIKEアプリのインストール
-        SPIKEのファームウェアを最新にするために、SPIKEアプリをインストールします。
-        
-        1.以下のURLにアクセスしてください。
-            https://education.lego.com/ja-jp/downloads/spike-app/software
-        2.Windows用のインストーラーをダウンロードしてください。
-            SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のアプリの2種類があります。
-            アプリのバージョンを固定するために、ダウンロード版をお勧めします。
-            「ダウンロードインストーラー」をクリックしてください。
-            ※この資料作成時では、ver2.0.4が最新バージョンです。
-        3.ダウンロードした、インストーラーを実行してください。
-        4.SPIKEアプリが起動すれば、インストールは終了です。
+### ・SPIKEアプリのインストール<br>
+SPIKEのファームウェアを最新にするために、SPIKEアプリをインストールします。
+
+1. 以下のURLにアクセスしてください。<br>
+https://education.lego.com/ja-jp/downloads/spike-app/software
+1. Windows用のインストーラーをダウンロードしてください。<br>
+SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のアプリの2種類があります。<br>
+アプリのバージョンを固定するために、ダウンロード版をお勧めします。<br>
+「ダウンロードインストーラー」をクリックしてください。<br>
+※この資料作成時では、ver2.0.4が最新バージョンです。
+1. ダウンロードした、インストーラーを実行してください。
+1. SPIKEアプリが起動すれば、インストールは終了です。
         
     ・Visual Studio Code
         SPIKEに、HackSPi用のPythonプログラムを書き込むためにインストールし、SPIKE用のプラグインをインストールします。
