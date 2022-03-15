@@ -1,7 +1,7 @@
 # HackSPiの開発環境セットアップの手順を示します。
 
 ## １．開発環境の物理的構成
-        HackSPiの構成は以下のようになっており、
+	HackSPiの構成は以下のようになっており、
 	PC、RaspberryPi、SPIKEによって成り立っています。
 	それぞれの開発環境の構築が必要です。
 ![RasPike構成](https://user-images.githubusercontent.com/5668197/158397962-09574f8a-19c1-41c0-b276-e1f98f1c406d.png)
@@ -10,11 +10,11 @@
 	ネットワーク管理者等に確認し、Raspberry Pi側に設定してください。
 
 ## 2．全体の流れ
-	2-1.PC側に必要なソフトウェアをインストールします。（PC環境構築）
-	2-2.RaspberryPi側の環境を構築します。（Raspberry Pi環境構築）
-	2-3.SPIKE側の環境を構築します。（SPIKE環境構築）
-	2-4.Raspberry Piと、SPIKEを接続させます。（Raspberry Piと、SPIKEの接続）
-	2-5.動作確認します。（動作確認）
+　2-1.PC側に必要なソフトウェアをインストールします。（PC環境構築）
+　2-2.RaspberryPi側の環境を構築します。（Raspberry Pi環境構築）
+　2-3.SPIKE側の環境を構築します。（SPIKE環境構築）
+　2-4.Raspberry Piと、SPIKEを接続させます。（Raspberry Piと、SPIKEの接続）
+　2-5.動作確認します。（動作確認）
 
 ## 3．インストール手順
 ### ・PC（Windows10）環境構築
