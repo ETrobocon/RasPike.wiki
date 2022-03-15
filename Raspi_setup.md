@@ -45,3 +45,59 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 
 ＝＝＝途中＝＝＝
 
+### ・Raspberry Pi Cameraの設定と、リモート接続設定
+Raspberry Cameraの設定と、PCとRaspberry Piのリモート接続設定を行います。
+
+1. Raspberry Piにssh接続してください。
+1. 次のコマンドを入力して、raspi-config ツールをインストールしてください。<br>
+”sudo apt-get install raspi-config”
+1. raspi-config ツールを起動してください。<br>
+”sudo raspi-config”
+1. 表示された設定画面で、次のように設定してください。<br>
+[3.Interface Options]→[I1.Legacy Camera]→＜Yes＞→＜Ok＞<br>
+[3.Interface Options]→[I3.VNC]→＜Yes＞→＜Ok＞<br>
+[1.System Options]→[S5.Boot]→[B3.Desktop] <br>
+[2.Display Options]→[D5.VNC Resolution]→VNC接続時に利用したい解像度を選択→＜Ok＞<br>
+1. 最後に、＜Finish＞→＜Yes＞を選びます。
+<br><br>
+
+### ・VNC接続のための設定
+VNCViewerでの接続のために、HDMIの設定を変えます。
+
+1. コマンドプロンプロから、ssh接続して、次のコマンドを入力してください。<br>
+”sudo nano /boot/config.txt”
+1. 上記 config.txt ファイルの、21行目あたりに記載してある、”＃hdmi_force_hotplug=1”の先頭の＃を削除してください。<br>
+保存方法は、”Crtl＋X”を押すと、セーブするか聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
+1. ここではリブートせずに、次の、SPIKEとのシリアル通信のための設定をしてから、リブートします。
+<br><br>
+
+### ・SPIKEとのシリアル通信のための設定
+SPIKEとのシリアル通信のために、GPIOの接続を有効にします。
+
+1. コマンドプロンプロから、ssh接続して、次のコマンドを入力してください。<br>
+”sudo nano /boot/config.txt”
+1. 上記 config.txt ファイルの、最後の行に、”dtoverlay=uart5”と入力してください。<br>
+保存方法は、”Crtl＋X”を押すと、セーブするか聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
+1. Raspberry Piをリブートします。次のコマンドを入力してください。<br>
+”sudo reboot”
+1. 再度ssh接続して、次のコマンドを入力してください。<br>
+”ls /dev/ttyA*”<br>
+”/dev/ttyAMA1” が存在すれば設定は完了です。
+<br><br>
+
+### ・VNC Viewerでの接続
+1. PC画面左下の「スタート」をクリックし「RealVNC」内の「VNC Viewer」をクリックしてください。
+1. 起動したVNC Viewerに、Raspberry PiのIPアドレスを入力して接続します。
+1. Username と password の入力を求められます。<br>
+”Pi” と ”raspberry" をそれぞれ入力してください。
+1. VNC Viewerで接続すると、最初にSet Country 画面が表示されます。Countryの設定をしてください。
+1. パスワードの変更を要求されます。パスワードの変更をしてください。
+1. Screenの設定やWiFiの設定画面が表示されます。適宜設定してください。
+1. ソフトウェアのアップデート画面が表示されます。ソフトウェアのアップデートは、30分程度かかります。時間に余裕があるときに実施してください。
+1. セットアップが完了したら、Raspberry Piをリスタートさせます。<br>
+VNC Viewerが固まったように見えますが、画面右上の×マークで終了します。
+<br><br>
+
+
+
+
