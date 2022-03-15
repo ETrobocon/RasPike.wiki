@@ -42,3 +42,6 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 ”sudo gem install shell”
 <br><br>
 
+
+＝＝＝途中＝＝＝
+
