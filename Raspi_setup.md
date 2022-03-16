@@ -38,8 +38,10 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 1. PCのコマンドプロンプトを開いてください。
 1. 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
 `ssh pi@raspberrypi.local`<br>
+![2-2-1-ssh接続と基本設定_Moment](https://user-images.githubusercontent.com/5668197/158615658-3132559e-cb9b-40fb-9129-72e2dd71a379.jpg)
 1. 次のような画面が出た場合には、「C:\Users\ユーザー名¥.ssh\known_hosts」に書き込まれているssh情報が現在のものと一致していないため、該当行を削除するか、ファイル自体を削除する必要があります。特に問題がなければ、削除してください。
 1. 次のような画面が出た場合には、”Yes”を入力して、Enterキーを押してください。
+![2-2-2-ssh接続と基本設定_Moment(2)](https://user-images.githubusercontent.com/5668197/158615702-686a111b-cae3-4950-bc2f-884ded7cd88c.jpg)
 1. パスワードを要求されるので、”raspberry”と入力してください。
 
 1. 開発に必要なruby をインストールします。<br>
@@ -102,6 +104,9 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 `ls /dev/ttyA*`<br>
 ”/dev/ttyAMA1” が存在すれば設定は完了です。
 <br><br>
+
+==ifconfig==
+
 
 ### ・VNC Viewerでの接続
 1. PC画面左下の「スタート」をクリックし「RealVNC」内の「VNC Viewer」をクリックしてください。
