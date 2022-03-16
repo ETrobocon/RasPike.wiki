@@ -40,6 +40,7 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 `ssh pi@raspberrypi.local`<br>
 ![2-2-1-ssh接続と基本設定_Moment](https://user-images.githubusercontent.com/5668197/158615658-3132559e-cb9b-40fb-9129-72e2dd71a379.jpg)
 1. 次のような画面が出た場合には、「C:\Users\ユーザー名¥.ssh\known_hosts」に書き込まれているssh情報が現在のものと一致していないため、該当行を削除するか、ファイル自体を削除する必要があります。特に問題がなければ、削除してください。
+![2-2-4-ssh接続と基本設定_Moment(4)](https://user-images.githubusercontent.com/5668197/158618503-5bff2239-4c1f-4e6e-a37a-9fec6a04e316.png)
 1. 次のような画面が出た場合には、”Yes”を入力して、Enterキーを押してください。
 ![2-2-2-ssh接続と基本設定_Moment(2)](https://user-images.githubusercontent.com/5668197/158615702-686a111b-cae3-4950-bc2f-884ded7cd88c.jpg)
 1. パスワードを要求されるので、”raspberry”と入力してください。
@@ -105,7 +106,17 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 ”/dev/ttyAMA1” が存在すれば設定は完了です。
 <br><br>
 
-==ifconfig==
+### ・無線接続のための準備
+1. 無線でssh接続するために、以下のコマンドを入力してIPアドレスを確認します。<br>
+`ifconfig`<br>
+1. 表示された、Wlan0に記載されている、IPアドレスを記録してください。
+1. "exit”を入力し、ssh接続を切断します。<br>
+`exit`<br>
+1. LANケーブルを抜いて、ssh接続を無線で行います。<br>
+次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
+`ssh pi@IPアドレス`<br>
+1. 以下のような表示になれば、無線でのssh接続が成功しています。
+<br><br>
 
 
 ### ・VNC Viewerでの接続
