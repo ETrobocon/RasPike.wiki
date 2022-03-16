@@ -8,15 +8,15 @@ Raspberry Pi のGPIOと、SPIKEのDポートを専用のケーブルで接続し
 Raspberry Pi のUSB Type-Aポートと、SPIKEのmicor USB Type-Bポートを、SPIKE付属のケーブルで接続します。<br>
 
 さらに、SPIKEの各ポートに以下のように各種センサーやモータを接続します。<br>
-'''
+```
 アームモータ : A
 右モータ : B
 左モータ : E
 カラーセンサー : C
 超音波センサー : F
 serial通信 : D
-'''
-
+```
+Raspberry Pi とモバイルバッテリーを
 
 
 ＝＝＝途中＝＝＝
