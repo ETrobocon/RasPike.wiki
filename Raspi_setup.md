@@ -12,9 +12,18 @@ Raspbianのイメージファイルが解凍されることを確認してくだ
 1. Etcherを使って、Raspbianのイメージファイルを、microSDカードに書き込みます。
 1. イメージファイルを書き込むと、"boot"という名前のSDカードが作成されます。<br>
 bootフォルダー内に、”wpa_supplicant.conf”というファイルと”ssh”というファイルを作成してください。<br>
-wpa_supplicant.conf はこちらから<br>
-ssh はこちらから<br>
+wpa_supplicant.conf の内容<br>
+```
+country=US
+ctrl_interface=DIR=/var/wpa_supplicant GROUP=netdev
+update_config=1
+network={
+    ssid="####"
+    psk="####"
+}
+```
 wpa_supplicant.confを任意のエディタで開き、ssid と pskの"####"の部分をご自身の環境に合わせて書き換えてください。<br>
+ssh は空のまま作成してください。<br>
 1. PCから、microSDカードを取り出してください。
 <br><br>
 
