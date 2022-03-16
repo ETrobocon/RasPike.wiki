@@ -25,33 +25,30 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 1. Raspberry Piとモバイルバッテリーを給電用ケーブルで接続してください。
 1. PCのコマンドプロンプトを開いてください。
 1. 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
-”ssh pi@raspberrypi.local”
+`ssh pi@raspberrypi.local`<br>
 1. 次のような画面が出た場合には、「C:\Users\ユーザー名¥.ssh\known_hosts」に書き込まれているssh情報が現在のものと一致していないため、該当行を削除するか、ファイル自体を削除する必要があります。特に問題がなければ、削除してください。
 1. 次のような画面が出た場合には、”Yes”を入力して、Enterキーを押してください。
 1. パスワードを要求されるので、”raspberry”と入力してください。
 
 1. 開発に必要なruby をインストールします。<br>
 まずは、apt-get をアップデートします。<br>
-"sudo apt-get upate"<br>
+`sudo apt-get upate`<br>
 次に、rubyをインストールします。<br>
-”sudo apt install ruby”<br>
+`sudo apt install ruby`<br>
 インストール後に、”ruby -v” を入力すると、バージョンが表示されます。<br>
 ※この資料作成時では、ver2.7.4p191（2021-07-07 rebision a21a3b7d23が最新バージョンです。<br>
 
 1. 開発に必要なshellをインストールします。<br>
-”sudo gem install shell”
+`sudo gem install shell`
 <br><br>
 
-### ・setjmp/longjmp特殊版のmake
-次のコマンドを実行してmangleを行わないsetjmp/longjmpをmakeしてください。
-
-```
-mkdir work
-cd work
-git clone https://github.com/ytoi/raspi_simple_setjmp.git
-cd raspi_simple_setjmp
-make
-```
+1. setjmp/longjmp特殊版をmakeします。<br>
+次のコマンドを実行してmangleを行わないsetjmp/longjmpをmakeしてください。<br>
+`mkdir work`<br>
+`cd work`<br>
+`git clone https://github.com/ytoi/raspi_simple_setjmp.git`<br>
+`cd raspi_simple_setjmp`<br>
+`make`<br>
 <br><br>
 
 ### ・Raspberry Pi Cameraの設定と、リモート接続設定
@@ -59,9 +56,9 @@ Raspberry Cameraの設定と、PCとRaspberry Piのリモート接続設定を�
 
 1. Raspberry Piにssh接続してください。
 1. 次のコマンドを入力して、raspi-config ツールをインストールしてください。<br>
-”sudo apt-get install raspi-config”
+`sudo apt-get install raspi-config`<br>
 1. raspi-config ツールを起動してください。<br>
-”sudo raspi-config”
+`sudo raspi-config`<br>
 1. 表示された設定画面で、次のように設定してください。<br>
 [3.Interface Options]→[I1.Legacy Camera]→＜Yes＞→＜Ok＞<br>
 [3.Interface Options]→[I3.VNC]→＜Yes＞→＜Ok＞<br>
@@ -74,9 +71,9 @@ Raspberry Cameraの設定と、PCとRaspberry Piのリモート接続設定を�
 VNCViewerでの接続のために、HDMIの設定を変えます。
 
 1. コマンドプロンプロから、ssh接続して、次のコマンドを入力してください。<br>
-”sudo nano /boot/config.txt”
+`sudo nano /boot/config.txt`<br>
 1. 上記 config.txt ファイルの、21行目あたりに記載してある、”＃hdmi_force_hotplug=1”の先頭の＃を削除してください。<br>
-保存方法は、”Crtl＋X”を押すと、セーブするか聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
+保存方法は、”Crtl＋X”を押すと、セーブするかを聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
 1. ここではリブートせずに、次の、SPIKEとのシリアル通信のための設定をしてから、リブートします。
 <br><br>
 
@@ -84,13 +81,13 @@ VNCViewerでの接続のために、HDMIの設定を変えます。
 SPIKEとのシリアル通信のために、GPIOの接続を有効にします。
 
 1. コマンドプロンプロから、ssh接続して、次のコマンドを入力してください。<br>
-”sudo nano /boot/config.txt”
+`sudo nano /boot/config.txt`<br>
 1. 上記 config.txt ファイルの、最後の行に、”dtoverlay=uart5”と入力してください。<br>
-保存方法は、”Crtl＋X”を押すと、セーブするか聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
+保存方法は、”Crtl＋X”を押すと、セーブするかを聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
 1. Raspberry Piをリブートします。次のコマンドを入力してください。<br>
-”sudo reboot”
+`sudo reboot`<br>
 1. 再度ssh接続して、次のコマンドを入力してください。<br>
-”ls /dev/ttyA*”<br>
+`ls /dev/ttyA*`<br>
 ”/dev/ttyAMA1” が存在すれば設定は完了です。
 <br><br>
 
@@ -106,7 +103,3 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 1. セットアップが完了したら、Raspberry Piをリスタートさせます。<br>
 VNC Viewerが固まったように見えますが、画面右上の×マークで終了します。
 <br><br>
-
-
-
-
