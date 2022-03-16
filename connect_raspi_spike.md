@@ -16,7 +16,8 @@ Raspberry Pi のUSB Type-Aポートと、SPIKEのmicor USB Type-Bポートを、
 超音波センサー : F
 serial通信 : D
 ```
-Raspberry Pi とモバイルバッテリーを
+これで、Raspberry Piと、SPIKEの接続は終了です。
+<br><br>
 
 
 ＝＝＝途中＝＝＝
