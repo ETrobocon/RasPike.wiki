@@ -12,15 +12,24 @@ SPIKEのOSが最新でない場合には、OSの更新画面が表示されま�
 更新ボタンを押してOSを更新してください。<br>
 ![3-1-2-ファームウェアの更新_Moment(2)](https://user-images.githubusercontent.com/5668197/158626727-3d9f62b1-8dcb-4ab9-a8f6-25ed4d5bf895.jpg)
 1. SPIKEアプリを終了させてください。
-1. OSを更新した後は、SPIKEを再起動してください。
+1. OSを更新した後は、SPIKEを再起動してください。<br>
 ※SPIKEの正面の丸ボタンを長押しすることで電源を切ることができます。
 <br><br>
 
 ### ・PCからSPIKE用プログラムの転送
 #### Mu Editorの場合
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
-1. Mu Editorを起動してください。
+1. Mu Editorを起動してください。<br>
+![3-2-1-raspike_etroboの書き込み_Moment(2)](https://user-images.githubusercontent.com/5668197/158629230-c5f9a1bc-73a9-45d7-bf68-bdaf58235d2c.jpg)
 1. raspike_etrobo.py を読み込んでください。
 1. 「ファイル」メニューをクリックしてください。
+![3-2-2-raspike_etroboの書き込み_Moment(3)](https://user-images.githubusercontent.com/5668197/158629286-327d658f-c6f5-4889-aa5c-23a08ddd8397.jpg)
 1. 画面右下の「コンピュータのファイル：」の中の"raspike_etrobo.py"を右クリックして、「main.pyをデバイスに書き込む」を選んでください。
+![3-2-3-raspike_etroboの書き込み_Moment(4)](https://user-images.githubusercontent.com/5668197/158629307-551a39c0-b0bb-41e0-93bf-6b89f3ee84af.jpg)
 1. 転送が終わると画面左下のステータスバーに、「デバイスへのコピーが成功しました。」と表示されます。
+![3-2-4-raspike_etroboの書き込み_Moment(5)](https://user-images.githubusercontent.com/5668197/158629333-950cea37-1ca3-47a9-8565-9f9875131ba3.jpg)
+<br><br>
+
+#### Visual Studio Codeの場合
+＝＝＝作成中＝＝＝
+
