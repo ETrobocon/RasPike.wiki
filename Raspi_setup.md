@@ -24,7 +24,7 @@ network={
 ```
 wpa_supplicant.confを任意のエディタで開き、ssid と pskの"####"の部分をご自身の環境に合わせて書き換えてください。<br>
 ssh は空のまま作成してください。<br>
-1. PCから、microSDカードを取り出してください。
+PCから、microSDカードを取り出してください。
 <br><br>
 
 ### ・PCとRaspberry Piの接続
