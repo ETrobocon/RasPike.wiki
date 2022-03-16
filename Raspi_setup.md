@@ -6,10 +6,13 @@ Raspberry Pi OSのバージョンは、Debian version: 11 (bullseye) 32bit版を
 1. 以下のURLにアクセスしてください。<br>
 https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-32-bit
 1. Raspberry Pi OS with desktop をダウンロードしてください。
+![2-1-1-RaspberyPiOSダウンロード_Moment](https://user-images.githubusercontent.com/5668197/158611881-a21e5815-bf31-45ab-b01f-868ef8ecd7ad.jpg)
 1. ダウンロードしたZipファイルをすべて展開してください。<br>
 Raspbianのイメージファイルが解凍されることを確認してください。<br>
 この資料作成時では、"2022-01-28-raspios-bullseye-armhf.img" です。
+![2-1-2-RaspberyPiOSダウンロード_Moment(2)](https://user-images.githubusercontent.com/5668197/158611914-f1c2a19e-da88-4768-b14e-290832031819.jpg)
 1. Etcherを使って、Raspbianのイメージファイルを、microSDカードに書き込みます。
+![2-1-3-](https://user-images.githubusercontent.com/5668197/158611955-4f3c9fae-2d40-497e-a9ee-d4c40868d0aa.jpg)
 1. イメージファイルを書き込むと、"boot"という名前のSDカードが作成されます。<br>
 bootフォルダー内に、”wpa_supplicant.conf”というファイルと”ssh”というファイルを作成してください。<br>
 wpa_supplicant.conf の内容<br>
