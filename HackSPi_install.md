@@ -13,7 +13,7 @@
 1. RaspberryPi側の環境を構築します。（[Raspberry Pi環境構築](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/Raspi_setup)）
 1. SPIKE側の環境を構築します。（[SPIKE環境構築](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/spike_setup)）
 1. Raspberry Piと、SPIKEを接続させます。（[Raspberry Piと、SPIKEの接続](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/connect_raspi_spike)）
-1. 動作確認します。（動作確認）
+1. 動作確認します。（[動作確認](https://github.com/ytoi/ev3rt_aspsim_raspi_linux/wiki/HackSPi_check)）
 <br><br>
 
 ## 3．よくある質問
