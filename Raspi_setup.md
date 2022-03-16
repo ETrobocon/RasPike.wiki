@@ -136,6 +136,6 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 1. ソフトウェアのアップデート画面が表示されます。ソフトウェアのアップデートは、30分程度かかります。時間に余裕があるときに実施してください。
 1. セットアップが完了したら、Raspberry Piをリスタートさせます。<br>
 ![2-6-4-VNC接続3_Moment(5)](https://user-images.githubusercontent.com/5668197/158624178-f8ef1bfe-a697-40cb-b03e-8ac4df17a365.jpg)
-VNC Viewerが固まったように見えますが、画面右上の×マークで終了します。
+VNC Viewerが固まったように見えますが、画面右上の×マークで終了します。<br>
 ![2-6-5-VNC接続3_Moment(6)](https://user-images.githubusercontent.com/5668197/158624206-17c74b39-e3b4-43f4-be5f-7d25c8a8b548.jpg)
 <br><br>
