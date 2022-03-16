@@ -20,9 +20,11 @@ Raspberry Piに直接ディスプレイや、キーボードを接続して操�
 https://www.realvnc.com/en/connect/download/viewer/
 1. Windows用のインストーラーをダウンロードしてください。<br>
 ※この資料作成時では、ver6.22.207が最新バージョンです。
+![1-2-1-VNC Viewのインストール_Moment](https://user-images.githubusercontent.com/5668197/158602692-8904b6f8-3a27-4bb2-9214-ae124bbcd6ae.jpg)
 1. ダウンロードした、インストーラーを実行してください。
 1. PC画面左下の「スタート」をクリックし「RealVNC」内の「VNCViewer」をクリックしてください。
 1. VNC Viewerの画面が起動すれば、インストールは終了です。
+![1-2-2-VNC Viewのインストール_Moment(2)](https://user-images.githubusercontent.com/5668197/158602771-6583c1d1-6782-4004-9de1-d0354c0b6cd6.jpg)
 <br><br>
 
 ### ・SPIKEアプリのインストール<br>
@@ -35,8 +37,10 @@ SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のア�
 アプリのバージョンを固定するために、ダウンロード版をお勧めします。<br>
 「ダウンロードインストーラー」をクリックしてください。<br>
 ※この資料作成時では、ver2.0.4が最新バージョンです。
+![1-3-1-SPIKEアプリのインストール1_Moment](https://user-images.githubusercontent.com/5668197/158602839-0daeca2c-77f7-43b8-88b0-b418ed2c44e3.jpg)
 1. ダウンロードした、インストーラーを実行してください。
 1. SPIKEアプリが起動すれば、インストールは終了です。
+![1-3-2-SPIKEアプリのインストール1_Moment(2)](https://user-images.githubusercontent.com/5668197/158602878-1c457633-b26d-428e-a974-54ae683c4de6.jpg)
 <br><br>
 
 ### ・Visual Studio Code
@@ -47,12 +51,16 @@ SPIKEに、HackSPi用のPythonプログラムを書き込むためにインス�
 https://code.visualstudio.com/
 1. Windows用のインストーラーをダウンロードしてください。<br>
 ※この資料作成時では、ver1.65.2が最新バージョンです。
+![1-4-1-1-VSCodeのインストール1_Moment](https://user-images.githubusercontent.com/5668197/158605309-827fdb03-49af-4ae3-864a-d29b0e522294.jpg)
 1. ダウンロードした、インストーラーを実行してください。
 1. Visual Studio Codeが起動します。
+![1-4-1-2-VSCodeのインストール1_Moment(2)](https://user-images.githubusercontent.com/5668197/158605371-616c2ada-04d0-410a-82a4-a83def585881.jpg)
 1. SPIKE用のプラグインをインストールするために、Extensionアイコンをクリックします。
 1. 検索バーに、”SPIKE”と入力して、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”を選択します。
 1. installボタンを押して、インストールしてください。
+![1-4-2-1VSCodeプラグイン1_Moment](https://user-images.githubusercontent.com/5668197/158606022-42d03119-ab44-4070-b633-219f3ed53ca5.jpg)
 1. Extensions のInstalledに、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”が表示されていれば、インストールは終了です。
+![1-4-3-1-VSCodeプラグイン2_Moment](https://user-images.githubusercontent.com/5668197/158605463-78771b6c-f1be-4212-826e-26cf479e85c7.jpg)
 <br><br>
 
 ### ・Mu Editor
@@ -63,6 +71,11 @@ SIKEに、HackSPi用のPythonプログラムを書き込むために、Mu Editor
 https://codewith.mu/
 1. Windows用のインストーラーをダウンロードしてください。<br>
 ※この資料作成時では、ver1.1.1が最新バージョンです。
+![1-5-1-MU Editorのインストール_Moment](https://user-images.githubusercontent.com/5668197/158608376-9d4c7aab-2d9b-480f-9e45-6404d1af7c14.jpg)
+![1-5-2-MU Editorのインストール_Moment(2)](https://user-images.githubusercontent.com/5668197/158608391-ede56d65-9724-4844-896a-371668f28f9d.jpg)
 1. ダウンロードした、インストーラーを実行してください。
-1. Mu Editorが起動すれば、インストールは終了です。（最初の起動には少々時間がかかります。）
+1. Mu Editorが起動します。途中にモード選択画面が表示されます。"Lego MicroPython"を選択してください。<br>
+![1-5-3-MU Editorのインストール_Moment(3)](https://user-images.githubusercontent.com/5668197/158608411-aff31870-9f10-4eea-ae20-4d5205e9cc27.jpg)
+エディタ画面が表示すれば、インストールは終了です。（最初の起動には少々時間がかかります。）
+![1-5-4-MU Editorのインストール_Moment(4)](https://user-images.githubusercontent.com/5668197/158608434-1c2e9ce5-b721-43dc-a37e-2bc45e7513b9.jpg)
 <br><br>
