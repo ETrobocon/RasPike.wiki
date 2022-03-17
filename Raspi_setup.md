@@ -23,6 +23,7 @@ update_config=1
 network={
     ssid="####"
     psk="####"
+    scan_ssid=1
 }
 ```
 wpa_supplicant.confを任意のエディタで開き、ssid と pskの"####"の部分をご自身の環境に合わせて書き換えてください。<br>
