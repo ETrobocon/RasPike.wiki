@@ -18,7 +18,7 @@ bootフォルダー内に、”wpa_supplicant.conf”というファイルと”
 wpa_supplicant.conf の内容<br>
 ```
 country=US
-ctrl_interface=DIR=/var/wpa_supplicant GROUP=netdev
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
 update_config=1
 network={
     ssid="####"
