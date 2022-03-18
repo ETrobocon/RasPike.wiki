@@ -80,6 +80,7 @@ Raspberry Cameraの設定と、PCとRaspberry Piのリモート接続設定を�
 [3.Interface Options]→[I3.VNC]→＜Yes＞→＜Ok＞<br>
 [1.System Options]→[S5.Boot]→[B3.Desktop] <br>
 [2.Display Options]→[D5.VNC Resolution]→VNC接続時に利用したい解像度を選択→＜Ok＞<br>
+    ※2022年3月18日現在、VNC接続時の解像度変更について、設定した解像度にならないという問題があるようです。<br>
 1. 最後に、＜Finish＞→＜Yes＞を選びます。
 <br><br>
 
