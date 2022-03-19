@@ -1,15 +1,16 @@
 ## PC（Windows10）環境構築
     ※この資料は、Windows10を対象として記載しています。
-### ・Etcherのインストール
+### ・Raspberry Pi Imagerのインストール
  Raspberry Pi用のLinuxOSイメージファイルをmicroSDカードに書き込むためにインストールします。<br>
  別のソフトをお持ちの場合には、インストールは不要です。
         
 1. 以下のURLにアクセスしてください。<br>
-https://www.balena.io/etcher/
+https://www.raspberrypi.com/software/
 1. Windows用のインストーラーをダウンロードしてください。<br>
-※この資料作成時では、ver1.7.7 が最新バージョンです。
+※この資料作成時では、ver1.7.1 が最新バージョンです。
 1. ダウンロードした、インストーラーを実行してください。
-1. Etcherの画面が起動すれば、インストールは終了です。
+1. Raspberry Pi Imagerの画面が起動すれば、インストールは終了です。
+![1-1-RaspberryPIImagerのインストール](https://user-images.githubusercontent.com/5668197/159108282-af955812-4ee6-45d6-84db-be64e91874a8.png)
 <br><br>
 
 ### ・VNC Viewのインストール
