@@ -8,16 +8,17 @@ Raspberry Pi Imagerを使って、Raspbianのイメージファイルを、micro
 ![1-1-RaspberryPIImagerのインストール](https://user-images.githubusercontent.com/5668197/159108814-4fa0c4bb-fd44-49c2-a9c1-03f3c5219cb0.png)
 1. 「Operating System」から、「Raspberry Pi OS(32bit) Debian Bullseye」を選択してください。<br>
 ![2-1-1-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159108783-b98400a8-eaae-4627-8ca7-4d325013b395.jpg)
-1. 設定ボタンを選択してください。<br>
+1. 設定ボタン（ギアのマーク）を選択してください。<br>
 ![2-1-2-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159108780-b963e683-560c-4dc6-97d1-cac653632e50.png)
 1. ssh接続を有効にするために、「Enable SSH」をクリックしてください。
-1. 「set username and password」をクリックして、設定してください。
-※この資料では、デフォルトの設定で、説明しています。
+1. 「set username and password」をクリックして、設定してください。<br>
+※この資料では、デフォルトの設定で、説明しています。<br>
 ![2-1-3-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109200-a1ab4a67-d25e-4a0b-97ca-9c03f1779bdd.jpg)
-1. wifiの設定をするために「Configure wifi」をクリックしてください。通常PCが利用しているwifi設定が設定されています。
+1. wifiの設定をするために「Configure wifi」をクリックしてください。通常PCが利用しているwifi設定が設定されています。<br>
 ![2-1-4-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109208-bcaf5958-bdd4-4b0e-ac0a-59d4945bf25c.jpg)
-1. 「Set locale settings」をクリックして、地域を選択してください。
-![2-1-5-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109209-e23c2eb9-0d75-48be-be71-d9240e67d182.jpg)
+1. 「Set locale settings」をクリックして、地域を選択してください。<br>
+![2-1-5-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109209-e23c2eb9-0d75-48be-be71-d9240e67d182.jpg)<br>
+1. 「SAVE」をクリックして、設定を保存してください。
 1. 「Storage」から、Raspberr Pi OSを書き込むドライブを選択してください。
 1. 書き込みが終了したら、PCから、microSDカードを取り出してください。
 <br><br>
