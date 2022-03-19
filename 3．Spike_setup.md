@@ -23,8 +23,9 @@ https://github.com/ytoi/ev3rt_aspsim_raspi_linux
 
 例えば、Zipファイルでダウンロードする方法は、次のようになります。<br>
 1. 「<>Code」の「Code」を選択し、「Download Zip」を選択してください。
-1. ダウンロードしたZipファイルを任意のフォルダーで解凍してください。
-　解凍したフォルダー内の、「spike」というフォルダー内に存在するpythonプログラムが、SPIKE側で動かすプログラムです。
+![3-1-3-SPIKE側プログラムの取得](https://user-images.githubusercontent.com/5668197/159103651-10821351-3705-450c-83f2-7022d403383f.png)
+1. ダウンロードしたZipファイルを任意のフォルダーで解凍してください。<br>
+解凍したフォルダー内の、「spike」というフォルダー内に存在するpythonプログラムが、SPIKE側で動かすプログラムです。
 <br><br>　
 
 ### ・PCからSPIKE用プログラムの転送
