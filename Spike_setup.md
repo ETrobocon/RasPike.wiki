@@ -17,7 +17,8 @@ SPIKEのOSが最新でない場合には、OSの更新画面が表示されま�
 <br><br>
 
 ### ・PCからSPIKE用プログラムの転送
-PCとからSPIKEにプログラムを転送する方法は、2パターンの方法があります。どちらかで実施してください。<br>
+PCからSPIKEにRaspike用プログラムを転送する方法には、Mu Editorか、Visual Studio Codeを使うパターンがあります。<br>
+どちらかで実施してください。<br>
 
 #### Mu Editorの場合
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
