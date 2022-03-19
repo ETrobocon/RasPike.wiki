@@ -91,7 +91,7 @@ VNCViewerでの接続のために、HDMIの設定を変えます。
 `sudo nano /boot/config.txt`<br>
 1. 上記 config.txt ファイルの、21行目あたりに記載してある、”＃hdmi_force_hotplug=1”の先頭の＃を削除してください。<br>
 保存方法は、”Crtl＋X”を押すと、セーブするかを聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
-![2-4-1-configの変更_Moment (1)](https://user-images.githubusercontent.com/5668197/158621332-5cbace1a-9626-4556-9fa8-6dd367010816.jpg)
+![2-4-1-configの変更](https://user-images.githubusercontent.com/5668197/159106383-8eaf7a6a-7ee0-402e-a1a7-3ed8ef232506.jpg)
 1. ここではリブートせずに、次の、SPIKEとのシリアル通信のための設定をしてから、リブートします。
 <br><br>
 
