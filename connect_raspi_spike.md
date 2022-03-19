@@ -1,4 +1,4 @@
-## Raspberry Piと、SPIKEの接続
+## Raspberry PiとSPIKEの接続
 
 ### ・専用ケーブルによる接続
 Raspberry Pi のGPIOと、SPIKEのDポートを専用のケーブルで接続します。<br>
