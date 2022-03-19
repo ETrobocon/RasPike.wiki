@@ -10,6 +10,8 @@ Raspberry Pi Imagerを使って、Raspbianのイメージファイルを、micro
 ![2-1-1-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159108783-b98400a8-eaae-4627-8ca7-4d325013b395.jpg)
 1. 設定ボタン（ギアのマーク）を選択してください。<br>
 ![2-1-2-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159108780-b963e683-560c-4dc6-97d1-cac653632e50.png)
+1. 「Set hostname」をクリックしてホスト名を入力してください。<br>
+※この資料では、デフォルトの設定で、説明しています。<br>
 1. ssh接続を有効にするために、「Enable SSH」をクリックしてください。
 1. 「set username and password」をクリックして、設定してください。<br>
 ※この資料では、デフォルトの設定で、説明しています。<br>
