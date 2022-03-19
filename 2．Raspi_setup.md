@@ -129,13 +129,6 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 1. Username と password の入力を求められます。<br>
 ”Pi” と ”raspberry" をそれぞれ入力してください。<br>
 ![2-6-2-VNC接続3_Moment(2)](https://user-images.githubusercontent.com/5668197/158624109-ba82a9c6-5275-4007-a677-0f819478ec0d.jpg)
-1. VNC Viewerで接続すると、最初にSet Country 画面が表示されます。Countryの設定をしてください。<br>
-![2-6-3-VNC接続3_Moment(3)](https://user-images.githubusercontent.com/5668197/158624138-e3a58678-8dee-4c1e-8b93-6e9d6367c5f6.jpg)
-1. パスワードの変更を要求されます。パスワードの変更をしてください。
-1. Screenの設定やWiFiの設定画面が表示されます。適宜設定してください。
-1. ソフトウェアのアップデート画面が表示されます。ソフトウェアのアップデートは、30分程度かかります。時間に余裕があるときに実施してください。
-1. セットアップが完了したら、Raspberry Piをリスタートさせます。<br>
-![2-6-4-VNC接続3_Moment(5)](https://user-images.githubusercontent.com/5668197/158624178-f8ef1bfe-a697-40cb-b03e-8ac4df17a365.jpg)<br>
-VNC Viewerが固まったように見えますが、画面右上の×マークで終了します。<br>
-![2-6-5-VNC接続3_Moment(6)](https://user-images.githubusercontent.com/5668197/158624206-17c74b39-e3b4-43f4-be5f-7d25c8a8b548.jpg)
+1. VNC Viewerで接続すると、初期設定画面が表示されますが、OSイメージファイルをmicroSDカードに書き込む際に設定していれば設定する必要がありません。「Cancel」をクリックしてください。<br>
+
 <br><br>
