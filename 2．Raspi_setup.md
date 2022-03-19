@@ -1,34 +1,25 @@
 ## Raspberry Pi 環境構築
 
 ### ・Raspberry Pi OSのインストール
-Raspberry Pi OSのバージョンは、Debian version: 11 (bullseye) 32bit版を使います。
+Raspberry Pi OSのバージョンは、Debian version: 11 (bullseye) 32bit版を使います。<br>
+Raspberry Pi Imagerを使って、Raspbianのイメージファイルを、microSDカードに書き込みます。<br>
 
-1. 以下のURLにアクセスしてください。<br>
-https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-32-bit
-1. Raspberry Pi OS with desktop をダウンロードしてください。
-![2-1-1-RaspberyPiOSダウンロード_Moment](https://user-images.githubusercontent.com/5668197/158611881-a21e5815-bf31-45ab-b01f-868ef8ecd7ad.jpg)
-1. ダウンロードしたZipファイルをすべて展開してください。<br>
-Raspbianのイメージファイルが解凍されることを確認してください。<br>
-この資料作成時では、"2022-01-28-raspios-bullseye-armhf.img" です。
-![2-1-2-RaspberyPiOSダウンロード_Moment(2)](https://user-images.githubusercontent.com/5668197/158611914-f1c2a19e-da88-4768-b14e-290832031819.jpg)
-1. Etcherを使って、Raspbianのイメージファイルを、microSDカードに書き込みます。
-![2-1-3-](https://user-images.githubusercontent.com/5668197/158611955-4f3c9fae-2d40-497e-a9ee-d4c40868d0aa.jpg)
-1. イメージファイルを書き込むと、"boot"という名前のSDカードが作成されます。<br>
-bootフォルダー内に、”wpa_supplicant.conf”というファイルと”ssh”というファイルを作成してください。<br>
-wpa_supplicant.conf の内容<br>
-```
-country=US
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-network={
-    ssid="####"
-    psk="####"
-    scan_ssid=1
-}
-```
-wpa_supplicant.confを任意のエディタで開き、ssid と pskの"####"の部分をご自身の環境に合わせて書き換えてください。<br>
-ssh は空のまま作成してください。<br>
-PCから、microSDカードを取り出してください。
+1. Raspberry Pi Imagerを起動してください。<br>
+![1-1-RaspberryPIImagerのインストール](https://user-images.githubusercontent.com/5668197/159108814-4fa0c4bb-fd44-49c2-a9c1-03f3c5219cb0.png)
+1. 「Operating System」から、「Raspberry Pi OS(32bit) Debian Bullseye」を選択してください。<br>
+![2-1-1-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159108783-b98400a8-eaae-4627-8ca7-4d325013b395.jpg)
+1. 設定ボタンを選択してください。<br>
+![2-1-2-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159108780-b963e683-560c-4dc6-97d1-cac653632e50.png)
+1. ssh接続を有効にするために、「Enable SSH」をクリックしてください。
+1. 「set username and password」をクリックして、設定してください。
+※この資料では、デフォルトの設定で、説明しています。
+![2-1-3-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109200-a1ab4a67-d25e-4a0b-97ca-9c03f1779bdd.jpg)
+1. wifiの設定をするために「Configure wifi」をクリックしてください。通常PCが利用しているwifi設定が設定されています。
+![2-1-4-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109208-bcaf5958-bdd4-4b0e-ac0a-59d4945bf25c.jpg)
+1. 「Set locale settings」をクリックして、地域を選択してください。
+![2-1-5-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109209-e23c2eb9-0d75-48be-be71-d9240e67d182.jpg)
+1. 「Storage」から、Raspberr Pi OSを書き込むドライブを選択してください。
+1. 書き込みが終了したら、PCから、microSDカードを取り出してください。
 <br><br>
 
 ### ・PCとRaspberry Piの接続
