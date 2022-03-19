@@ -44,7 +44,7 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 
 1. 開発に必要なruby をインストールします。<br>
 まずは、apt-get をアップデートします。<br>
-`sudo apt-get upate`<br>
+`sudo apt-get update`<br>
 次に、rubyをインストールします。<br>
 `sudo apt install ruby`<br>
 インストール後に、”ruby -v” を入力すると、バージョンが表示されます。<br>
