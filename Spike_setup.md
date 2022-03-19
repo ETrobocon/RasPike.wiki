@@ -17,6 +17,8 @@ SPIKEのOSが最新でない場合には、OSの更新画面が表示されま�
 <br><br>
 
 ### ・PCからSPIKE用プログラムの転送
+PCとからSPIKEにプログラムを転送する方法は、2パターンの方法があります。どちらかで実施してください。<br>
+
 #### Mu Editorの場合
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
 1. Mu Editorを起動してください。<br>
@@ -32,4 +34,14 @@ SPIKEのOSが最新でない場合には、OSの更新画面が表示されま�
 
 #### Visual Studio Codeの場合
 ＝＝＝作成中＝＝＝
+1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
+1. VBisual Studio Codeを起動してください。<br>
+1. 画面左下のアイコンをクリックしてください。画面上部にSPIKEと接続するCOMポートを選んで、SPIKEと接続してください。<br>
+※接続するCOMポートは、ご自身の環境によって異なります。<br>
+1. raspike_etrobo.py を読み込んでください。
+1. 画面右上の「LEGO Hub:Start Program」をクリックしてください。
+1. 画面中央に現れる、スロット番号の2番を選んでプログラムを書き込んでください。
+1. 転送が終わるとVisual Studio Code には、次のような画面が表示されます。<br>
+また、SPIKEが再起動し、SPIKEのLEDに「ET」と表示されてプログラム実行状態になります。
+<br><br>
 
