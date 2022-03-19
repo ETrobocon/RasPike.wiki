@@ -26,7 +26,7 @@
 `make start`<br>
 
 1. ロボットの動きを止めるときは、SPIKEの正面の丸ボタンを長押ししてください。<br>
-Raspberry Pi側は、」Crtl＋」を押してプログラムを終了させてください。<br>
+Raspberry Pi側は、「Crtl＋C」を押してプログラムを終了させてください。<br>
 
 <br>
 【注意】SPIKEの電源を入れたまま何度もSPIKEのプログラムを実行しているとSPIKE側のpythonがどんどん重くなり、性能が悪くなります。<br>
