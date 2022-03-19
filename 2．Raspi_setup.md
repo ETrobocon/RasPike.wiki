@@ -15,6 +15,7 @@ Raspbianのイメージファイルが解凍されることを確認してくだ
 ![2-1-3-](https://user-images.githubusercontent.com/5668197/158611955-4f3c9fae-2d40-497e-a9ee-d4c40868d0aa.jpg)
 1. イメージファイルを書き込むと、"boot"という名前のSDカードが作成されます。<br>
 bootフォルダー内に、”wpa_supplicant.conf”というファイルと”ssh”というファイルを作成してください。<br>
+<br>
 wpa_supplicant.conf の内容<br>
 ```
 country=US
