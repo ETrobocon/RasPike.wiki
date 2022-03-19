@@ -44,7 +44,7 @@ SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のア�
 <br><br>
 
 ### ・Visual Studio Code
-SPIKEに、HackSPi用のPythonプログラムを書き込むためにインストールし、SPIKE用のプラグインをインストールします。<br>
+SPIKEに、RasPike用のPythonプログラムを書き込むためにインストールし、SPIKE用のプラグインをインストールします。<br>
 この後に記載する、Mu Editorを利用する場合には、インストールは不要です。
 
 1. 以下のURLにアクセスしてください。<br>
