@@ -121,6 +121,7 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
 `ssh pi@IPアドレス`<br>
 1. 以下のような表示になれば、無線でのssh接続が成功しています。
+![2-5-2-ssh接続と基本設定_Moment(4)](https://user-images.githubusercontent.com/5668197/159099084-9e81f379-23d5-49ca-a661-487faf92da01.png)
 <br><br>
 
 
