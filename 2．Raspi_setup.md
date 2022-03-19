@@ -16,7 +16,9 @@ Raspberry Pi Imagerを使って、Raspbianのイメージファイルを、micro
 1. 「set username and password」をクリックして、設定してください。<br>
 ※この資料では、デフォルトの設定で、説明しています。<br>
 ![2-1-3-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109200-a1ab4a67-d25e-4a0b-97ca-9c03f1779bdd.jpg)
-1. wifiの設定をするために「Configure wifi」をクリックしてください。通常PCが利用しているwifi設定が設定されています。<br>
+1. wifiの設定をするために「Configure wifi」をクリックしてください。<br>
+通常PCが利用しているwifi設定が設定されています。<br>
+SSIDをステルスモードにしている環境では、「Hidden SSID」にチェックをつけてください。<br>
 ![2-1-4-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109208-bcaf5958-bdd4-4b0e-ac0a-59d4945bf25c.jpg)
 1. 「Set locale settings」をクリックして、地域を選択してください。<br>
 ![2-1-5-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109209-e23c2eb9-0d75-48be-be71-d9240e67d182.jpg)<br>
