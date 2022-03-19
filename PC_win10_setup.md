@@ -59,12 +59,12 @@ https://code.visualstudio.com/
 1. 検索バーに、”SPIKE”と入力して、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”を選択します。
 1. installボタンを押して、インストールしてください。
 ![1-4-2-1VSCodeプラグイン1_Moment](https://user-images.githubusercontent.com/5668197/158606022-42d03119-ab44-4070-b633-219f3ed53ca5.jpg)
-1. Extensions のInstalledに、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”が表示されていれば、インストールは終了です。
+1. Extensions のInstalledに、”LEGO SPIKE Prime / MINDSTORMS Robot Inventor Extension”が表示されていれば、インストールは終了です。<br>
 ![1-4-3-1-VSCodeプラグイン2_Moment](https://user-images.githubusercontent.com/5668197/158605463-78771b6c-f1be-4212-826e-26cf479e85c7.jpg)
 <br><br>
 
 ### ・Mu Editor
-SIKEに、HackSPi用のPythonプログラムを書き込むために、Mu Editorをインストールします。<br>
+SPIKEに、HackSPi用のPythonプログラムを書き込むために、Mu Editorをインストールします。<br>
 上記に記載してある、Visual Studio Codeを利用する場合には、インストールは不要です。
 
 1. 以下のURLにアクセスしてください。<br>
