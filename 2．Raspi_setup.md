@@ -28,8 +28,9 @@ Raspberry Pi Imagerを使って、Raspbianのイメージファイルを、micro
 ### ・PCとRaspberry Piの接続
 Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 
-1. Raspberry Pi とPCを、LANケーブルで接続してください。
-1. Raspberry Piとモバイルバッテリーを給電用ケーブルで接続してください。
+1. Raspberry Pi に作成したmicroSDカードを差し込んでください。
+1. Raspberry Piとモバイルバッテリーを給電用ケーブルで接続してください。<br>
+※wifiの設定をしていない場合や、wifiでの接続が失敗する場合には、PCを、LANケーブルで接続してください。
 1. PCのコマンドプロンプトを開いてください。
 1. 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
 `ssh pi@raspberrypi.local`<br>
