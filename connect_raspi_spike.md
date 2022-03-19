@@ -20,6 +20,3 @@ serial通信 : D
 ```
 これで、Raspberry Piと、SPIKEの接続は終了です。
 <br><br>
-
-
-＝＝＝途中＝＝＝
