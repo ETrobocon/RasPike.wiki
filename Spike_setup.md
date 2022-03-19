@@ -33,15 +33,19 @@ PCとからSPIKEにプログラムを転送する方法は、2パターンの方
 <br><br>
 
 #### Visual Studio Codeの場合
-＝＝＝作成中＝＝＝
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
 1. VBisual Studio Codeを起動してください。<br>
-1. 画面左下のアイコンをクリックしてください。画面上部にSPIKEと接続するCOMポートを選んで、SPIKEと接続してください。<br>
+1. 画面左下のアイコンをクリックしてください。画面上部でSPIKEと接続するCOMポートを選んで、SPIKEと接続してください。<br>
 ※接続するCOMポートは、ご自身の環境によって異なります。<br>
+![3-3-1- raspike_etroboの書き込み‗VSCode_Moment](https://user-images.githubusercontent.com/5668197/159101545-5a818c61-7abc-4b60-8354-9023dda517e6.jpg)
+![3-3-2-raspike_etroboの書き込み‗VSCode_Moment](https://user-images.githubusercontent.com/5668197/159101564-e7bcc193-2b42-4198-a149-5321fd48e120.jpg)
 1. raspike_etrobo.py を読み込んでください。
 1. 画面右上の「LEGO Hub:Start Program」をクリックしてください。
+![3-3-3-raspike_etroboの書き込み‗VSCode_Moment](https://user-images.githubusercontent.com/5668197/159101569-b50dd129-83b4-4285-a47d-d7e2d4454744.jpg)
 1. 画面中央に現れる、スロット番号の2番を選んでプログラムを書き込んでください。
+![3-3-4-raspike_etroboの書き込み‗VSCode_Moment](https://user-images.githubusercontent.com/5668197/159101599-71a44bd1-88b8-4167-9b9b-f5b6993b00d5.jpg)
 1. 転送が終わるとVisual Studio Code には、次のような画面が表示されます。<br>
+![3-3-5-raspike_etroboの書き込み‗VSCode_Moment](https://user-images.githubusercontent.com/5668197/159101605-8c60b284-6da2-4644-9890-238f76bf9dc1.jpg)
 また、SPIKEが再起動し、SPIKEのLEDに「ET」と表示されてプログラム実行状態になります。
 <br><br>
 
