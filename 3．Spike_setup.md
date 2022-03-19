@@ -16,6 +16,17 @@ SPIKEのOSが最新でない場合には、OSの更新画面が表示されま�
 ※SPIKEの正面の丸ボタンを長押しすることで電源を切ることができます。
 <br><br>
 
+### ・SPIKE用プログラムの取得
+SPIKE側で動かすRasPikeプログラムを取得します。<br>
+以下のgithbuから、取得してください。<br>
+https://github.com/ytoi/ev3rt_aspsim_raspi_linux
+
+例えば、Zipファイルでダウンロードする方法は、次のようになります。<br>
+1. 「<>Code」の「Code」を選択し、「Download Zip」を選択してください。
+1. ダウンロードしたZipファイルを任意のフォルダーで解凍してください。
+　解凍したフォルダー内の、「spike」というフォルダー内に存在するpythonプログラムが、SPIKE側で動かすプログラムです。
+<br><br>　
+
 ### ・PCからSPIKE用プログラムの転送
 PCからSPIKEにRaspike用プログラムを転送する方法には、Mu Editorか、Visual Studio Codeを使うパターンがあります。<br>
 どちらかで実施してください。<br>
