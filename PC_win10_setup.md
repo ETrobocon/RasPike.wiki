@@ -43,9 +43,27 @@ SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のア�
 ![1-3-2-SPIKEアプリのインストール1_Moment(2)](https://user-images.githubusercontent.com/5668197/158602878-1c457633-b26d-428e-a974-54ae683c4de6.jpg)
 <br><br>
 
+### ・Mu Editor
+SPIKEに、RasPike用のPythonプログラムを書き込むために、Mu Editorをインストールします。<br>
+この後に記載する、Visual Studio Codeを利用する場合には、インストールは不要です。
+
+1. 以下のURLにアクセスしてください。<br>
+https://codewith.mu/
+1. Windows用のインストーラーをダウンロードしてください。<br>
+※この資料作成時では、ver1.1.1が最新バージョンです。
+![1-5-1-MU Editorのインストール_Moment](https://user-images.githubusercontent.com/5668197/158608376-9d4c7aab-2d9b-480f-9e45-6404d1af7c14.jpg)
+![1-5-2-MU Editorのインストール_Moment(2)](https://user-images.githubusercontent.com/5668197/158608391-ede56d65-9724-4844-896a-371668f28f9d.jpg)
+1. ダウンロードした、インストーラーを実行してください。
+1. Mu Editorが起動します。途中にモード選択画面が表示されます。"Lego MicroPython"を選択してください。<br>
+![1-5-3-MU Editorのインストール_Moment(3)](https://user-images.githubusercontent.com/5668197/158608411-aff31870-9f10-4eea-ae20-4d5205e9cc27.jpg)
+エディタ画面が表示すれば、インストールは終了です。（最初の起動には少々時間がかかります。）
+![1-5-4-MU Editorのインストール_Moment(4)](https://user-images.githubusercontent.com/5668197/158608434-1c2e9ce5-b721-43dc-a37e-2bc45e7513b9.jpg)
+<br><br>
+
+
 ### ・Visual Studio Code
 SPIKEに、RasPike用のPythonプログラムを書き込むためにインストールし、SPIKE用のプラグインをインストールします。<br>
-この後に記載する、Mu Editorを利用する場合には、インストールは不要です。
+上記の、Mu Editorを利用する場合には、インストールは不要です。
 
 1. 以下のURLにアクセスしてください。<br>
 https://code.visualstudio.com/
@@ -63,19 +81,3 @@ https://code.visualstudio.com/
 ![1-4-3-1-VSCodeプラグイン2_Moment](https://user-images.githubusercontent.com/5668197/158605463-78771b6c-f1be-4212-826e-26cf479e85c7.jpg)
 <br><br>
 
-### ・Mu Editor
-SPIKEに、HackSPi用のPythonプログラムを書き込むために、Mu Editorをインストールします。<br>
-上記に記載してある、Visual Studio Codeを利用する場合には、インストールは不要です。
-
-1. 以下のURLにアクセスしてください。<br>
-https://codewith.mu/
-1. Windows用のインストーラーをダウンロードしてください。<br>
-※この資料作成時では、ver1.1.1が最新バージョンです。
-![1-5-1-MU Editorのインストール_Moment](https://user-images.githubusercontent.com/5668197/158608376-9d4c7aab-2d9b-480f-9e45-6404d1af7c14.jpg)
-![1-5-2-MU Editorのインストール_Moment(2)](https://user-images.githubusercontent.com/5668197/158608391-ede56d65-9724-4844-896a-371668f28f9d.jpg)
-1. ダウンロードした、インストーラーを実行してください。
-1. Mu Editorが起動します。途中にモード選択画面が表示されます。"Lego MicroPython"を選択してください。<br>
-![1-5-3-MU Editorのインストール_Moment(3)](https://user-images.githubusercontent.com/5668197/158608411-aff31870-9f10-4eea-ae20-4d5205e9cc27.jpg)
-エディタ画面が表示すれば、インストールは終了です。（最初の起動には少々時間がかかります。）
-![1-5-4-MU Editorのインストール_Moment(4)](https://user-images.githubusercontent.com/5668197/158608434-1c2e9ce5-b721-43dc-a37e-2bc45e7513b9.jpg)
-<br><br>
