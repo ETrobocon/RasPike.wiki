@@ -18,7 +18,7 @@ SPIKEのOSが最新でない場合には、OSの更新画面が表示されま�
 
 ### ・SPIKE用プログラムの取得
 SPIKE側で動かすRasPikeプログラムを取得します。<br>
-以下のgithbuから、取得してください。<br>
+以下のgithubから、取得してください。<br>
 https://github.com/ytoi/ev3rt_aspsim_raspi_linux
 
 例えば、Zipファイルでダウンロードする方法は、次のようになります。<br>
