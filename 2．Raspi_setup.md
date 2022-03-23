@@ -84,7 +84,7 @@ Raspberry Cameraの設定と、PCとRaspberry Piのリモート接続設定を�
 ### ・VNC接続のための設定
 VNCViewerでの接続のために、HDMIの設定を変えます。
 
-1. コマンドプロンプロから、ssh接続して、次のコマンドを入力してください。<br>
+1. コマンドプロンプトから、ssh接続して、次のコマンドを入力してください。<br>
 `sudo nano /boot/config.txt`<br>
 1. 上記 config.txt ファイルの、21行目あたりに記載してある、”＃hdmi_force_hotplug=1”の先頭の＃を削除してください。<br>
 保存方法は、”Crtl＋X”を押すと、セーブするかを聞かれるので、”Yes”を選択し、保存するファイル名を確認して、上書き保存してください。
