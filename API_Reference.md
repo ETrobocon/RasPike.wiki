@@ -37,7 +37,8 @@ SPIKEのAPIで取得された値を返します
 
 ## 本体ボタン
 
-SPIKEのボタンに対応します。SPIKEの使用上LEFT_BUTTON、RIGHT_BUTTON、ENTER_BUTTON(センター)、飲み対応します。
+SPIKEのボタンに対応します。SPIKEの使用上LEFT_BUTTON、RIGHT_BUTTON、ENTER_BUTTON(センター)、のみ対応します。
+(3/27対応予定)
 
 | 関数  | 対応状況   | 備考     |
 |:--------|:--------:|:--------|
@@ -286,12 +287,11 @@ ETロボコンでは使用しないため、下記のAPIには**対応してい�
 
 アプリケーション（チームのプログラムファイル）内で、RasPikeかEV3RTかの実装を切り分けることが出来ます。
 
+```
 #if defined(MAKE_RASPIKE)
     static const int _RASPIKE = 1;  /* RasPike用ビルドです */
 #elif defined(MAKE_EV3)
     static const int _RASPIKE = 0; /* EV3用ビルドです */
 #endif
-```
-定数を基に、例えばこんな風に引数を切り替えます。
 ```
 
