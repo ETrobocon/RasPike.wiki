@@ -1,4 +1,4 @@
-# ETロボコンシミュレータにおけるEV3RTのAPI対応
+# RasPikeにおけるEV3RTのAPI対応
 
 ## Summary
 2022/3/27 時点でのRasPikeにおけるEV3RTのAPIサポートは以下のようになっています。  
