@@ -16,12 +16,13 @@ SPIKEのOSが最新でない場合には、OSの更新画面が表示されま�
 ※SPIKEの正面の丸ボタンを長押しすることで電源を切ることができます。
 <br><br>
 
-### ・SPIKE用プログラムの取得
-SPIKE側で動かすRasPikeプログラムを取得します。<br>
-以下のgithubから、取得してください。<br>
-https://github.com/ytoi/ev3rt_aspsim_raspi_linux
+### ・SPIKE用プログラムの取得（PC上で行います)
+SPIKE側で動かすRasPikeプログラムを取得します。これはPC上での作業になります。<br>
+以下のコマンドでソースコードを、取得してください。<br>
 
-例えば、Zipファイルでダウンロードする方法は、次のようになります。<br>
+git clone https://github.com/ETrobocon/RasPike.git
+
+Zipファイルでダウンロードする場合は、次のようになります。ただし、RasPike環境は今後更新が予想されるので、上記のようにgitからcloneしてくる方が良いでしょう。<br>
 1. 「<>Code」の「Code」を選択し、「Download Zip」を選択してください。
 ![3-1-3-SPIKE側プログラムの取得](https://user-images.githubusercontent.com/5668197/159103651-10821351-3705-450c-83f2-7022d403383f.png)
 1. ダウンロードしたZipファイルを任意のフォルダーで解凍してください。<br>
@@ -30,9 +31,9 @@ https://github.com/ytoi/ev3rt_aspsim_raspi_linux
 
 ### ・PCからSPIKE用プログラムの転送
 PCからSPIKEにRaspike用プログラムを転送する方法には、Mu Editorか、Visual Studio Codeを使うパターンがあります。<br>
-どちらかで実施してください。<br>
+Visual Studio Codeを使う方法は主にSPIKE側のデバッグ用途です。標準プログラム上で動作するため、パフォーマンスが悪くなります。競技で使用するにはMu Editorでメインプログラムを書き換える方法を使用してください。<br>
 
-#### Mu Editorの場合
+#### Mu Editorの場合（推奨のやり方)
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
 1. Mu Editorを起動してください。<br>
 ![3-2-1-raspike_etroboの書き込み_Moment(2)](https://user-images.githubusercontent.com/5668197/158629230-c5f9a1bc-73a9-45d7-bf68-bdaf58235d2c.jpg)
@@ -45,7 +46,9 @@ PCからSPIKEにRaspike用プログラムを転送する方法には、Mu Editor
 ![3-2-4-raspike_etroboの書き込み_Moment(5)](https://user-images.githubusercontent.com/5668197/158629333-950cea37-1ca3-47a9-8565-9f9875131ba3.jpg)
 <br><br>
 
-#### Visual Studio Codeの場合
+※RasPikeのプログラムを書き込んだ状態だとSPIKE教育用プログラムや次に紹介するVisual Studio　Codeでの接続ができなくなります。その場合、「raspike_etrobo.py」をSPIKEに書き込むのと同じ手順で、spikeディレクトリにあるmain.pyをSPIKE側に書き込んでください。
+
+#### Visual Studio Codeの場合(デバッグ用途のため、競技などでは使用しないでください)
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
 1. VBisual Studio Codeを起動してください。<br>
 1. 画面左下のアイコンをクリックしてください。画面上部でSPIKEと接続するCOMポートを選んで、SPIKEと接続してください。<br>
