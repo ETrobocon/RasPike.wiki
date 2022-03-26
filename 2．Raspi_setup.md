@@ -54,13 +54,10 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 `sudo gem install shell`
 <br><br>
 
-1. setjmp/longjmp特殊版をmakeします。<br>
-次のコマンドを実行してmangleを行わないsetjmp/longjmpをmakeしてください。<br>
+1. 作業用ディレクトリの作成<br>
+次のコマンドを実行して作業用のディレクトリを作成してください<br>
 `mkdir work`<br>
 `cd work`<br>
-`git clone https://github.com/ytoi/raspi_simple_setjmp.git`<br>
-`cd raspi_simple_setjmp`<br>
-`make`<br>
 <br><br>
 
 ### ・Raspberry Pi Cameraの設定と、リモート接続設定
