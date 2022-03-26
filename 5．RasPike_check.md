@@ -35,4 +35,36 @@ Visual Studio Codeを使ったプログラムの実行の場合、”ET”は表
 <br><br>
 
 
+### ・gdbを使った実行
 
+Linux上で動作しているため、aspファイルに対しいてgdbでのデバッグができます。
+
+```
+gdb asp
+gdb) set environment LD_PRELOAD=../../../raspi_simple_setjmp/libssetjmp.so
+gdb) handle SIGUSR2 noprint nostop pass
+gdb) run -d ../common/device_config.txt
+```
+で実行できます。シミュレータではSIGUSR2をプライオリティ変更のとりがとして利用しているので、SIGUSR2をgdbがトラップせずにaspアプリ側に渡す必要があります。
+libssetjmp.soの置いている場所に合わせて変更してください。
+
+.gdbinitに書いておく方法もあります。
+.gdbinit
+```
+set environment LD_PRELOAD=../../../raspi_simple_setjmp/libssetjmp.so
+handle SIGALRM nostop noprint pass
+handle SIGUSR2 nostop noprint pass
+run -d ../common/device_config.txt
+```
+
+ただし、これを行う場合には~/.gdbinitの方にも以下の記述が必要です。
+```
+add-auto-load-safe-path /home/pi/work/RasPike/sdk/workspace/.gdbinit
+```
+
+workspaceがある実際の場所に変更してください。
+
+
+
+ただし、以下のことに注意ください。
+EV3RTで動作しているタスクは、RasPike上では１つのスレッド内でタスクを切り替えて動作しています。そのため、gdbでみるとスレッドはThread1がメインタスクでこの中でEV3RTのマルチタスク処理が動いています。Thread2はSPIKEからのイベント待ちのスレッドです。また、breakなどをかけすぎると、タイムアウトで正常に動作しなくなることがあります。不正アクセスなどの調査程度の利用にしてください。
