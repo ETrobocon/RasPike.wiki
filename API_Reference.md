@@ -38,12 +38,11 @@ SPIKEのAPIで取得された値を返します
 ## 本体ボタン
 
 SPIKEのボタンに対応します。SPIKEの使用上LEFT_BUTTON、RIGHT_BUTTON、ENTER_BUTTON(センター)、のみ対応します。
-(3/27対応予定)
 
 | 関数  | 対応状況   | 備考     |
 |:--------|:--------:|:--------|
 | ev3_button_is_pressed()  | ○        | - |
-| ev3_button_set_on_clicked() | ○*        | 動作未検証 |
+| ev3_button_set_on_clicked() | ○        | - |
 
 
 ## LCD
