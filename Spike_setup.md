@@ -34,6 +34,13 @@ PCからSPIKEにRaspike用プログラムを転送する方法には、Mu Editor
 Visual Studio Codeを使う方法は主にSPIKE側のデバッグ用途です。標準プログラム上で動作するため、パフォーマンスが悪くなります。競技で使用するにはMu Editorでメインプログラムを書き換える方法を使用してください。<br>
 
 #### Mu Editorの場合（推奨のやり方)
+
+#### 注意！
+
+この手順ではSPIKEの起動プログラムとしてraspike_etrobo.pyを起動するようにファイルを書き換えます。
+この作業を行うと、RasPikeのプログラムを書き込んだ状態だと**SPIKE教育用プログラムや次に紹介するVisual Studio Codeでの接続ができなくなります**。その場合、「raspike_etrobo.py」をSPIKEに書き込むのと同じ手順で、spikeディレクトリにある「**main.py**」をSPIKE側に書き込んでください。
+
+
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
 1. Mu Editorを起動してください。<br>
 ![3-2-1-raspike_etroboの書き込み_Moment(2)](https://user-images.githubusercontent.com/5668197/158629230-c5f9a1bc-73a9-45d7-bf68-bdaf58235d2c.jpg)
@@ -46,7 +53,7 @@ Visual Studio Codeを使う方法は主にSPIKE側のデバッグ用途です。
 ![3-2-4-raspike_etroboの書き込み_Moment(5)](https://user-images.githubusercontent.com/5668197/158629333-950cea37-1ca3-47a9-8565-9f9875131ba3.jpg)
 <br><br>
 
-※RasPikeのプログラムを書き込んだ状態だとSPIKE教育用プログラムや次に紹介するVisual Studio Codeでの接続ができなくなります。その場合、「raspike_etrobo.py」をSPIKEに書き込むのと同じ手順で、spikeディレクトリにあるmain.pyをSPIKE側に書き込んでください。
+
 
 #### Visual Studio Codeの場合(デバッグ用途のため、競技などでは使用しないでください)
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
