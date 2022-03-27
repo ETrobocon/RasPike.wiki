@@ -46,11 +46,11 @@ Visual Studio Codeを使う方法は主にSPIKE側のデバッグ用途です。
 ![3-2-4-raspike_etroboの書き込み_Moment(5)](https://user-images.githubusercontent.com/5668197/158629333-950cea37-1ca3-47a9-8565-9f9875131ba3.jpg)
 <br><br>
 
-※RasPikeのプログラムを書き込んだ状態だとSPIKE教育用プログラムや次に紹介するVisual Studio　Codeでの接続ができなくなります。その場合、「raspike_etrobo.py」をSPIKEに書き込むのと同じ手順で、spikeディレクトリにあるmain.pyをSPIKE側に書き込んでください。
+※RasPikeのプログラムを書き込んだ状態だとSPIKE教育用プログラムや次に紹介するVisual Studio Codeでの接続ができなくなります。その場合、「raspike_etrobo.py」をSPIKEに書き込むのと同じ手順で、spikeディレクトリにあるmain.pyをSPIKE側に書き込んでください。
 
 #### Visual Studio Codeの場合(デバッグ用途のため、競技などでは使用しないでください)
 1. PCとSPIKEを、SPIKE付属のUSBケーブルで接続してください。
-1. VBisual Studio Codeを起動してください。<br>
+1. Visual Studio Codeを起動してください。<br>
 1. 画面左下のアイコンをクリックしてください。画面上部でSPIKEと接続するCOMポートを選んで、SPIKEと接続してください。<br>
 ※接続するCOMポートは、ご自身の環境によって異なります。<br>
 ![3-3-1- raspike_etroboの書き込み‗VSCode_Moment](https://user-images.githubusercontent.com/5668197/159101545-5a818c61-7abc-4b60-8354-9023dda517e6.jpg)

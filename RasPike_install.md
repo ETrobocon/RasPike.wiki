@@ -9,11 +9,11 @@
 <br><br>
 
 ## 2．全体の流れ
-1. PC側に必要なソフトウェアをインストールします。（[PC環境構築](1．PC_win10_setup)）
-1. RaspberryPi側の環境を構築します。（[Raspberry Pi環境構築](2．Raspi_setup)）
-1. SPIKE側の環境を構築します。（[SPIKE環境構築](3．spike_setup)）
-1. Raspberry Piと、SPIKEを接続させます。（[Raspberry PiとSPIKEの接続](4．connect_raspi_spike)）
-1. 動作確認します。（[動作確認](5．RasPike_check)）
+1. PC側に必要なソフトウェアをインストールします。（[Windows環境構築](PC_win10_setup)  / [Mac環境構築](PC_mac_setup)）
+1. RaspberryPi側の環境を構築します。（[Raspberry Pi環境構築](Raspi_setup)）
+1. SPIKE側の環境を構築します。（[SPIKE環境構築](spike_setup)）
+1. Raspberry Piと、SPIKEを接続させます。（[Raspberry PiとSPIKEの接続](connect_raspi_spike)）
+1. 動作確認します。（[動作確認](RasPike_check)）
 <br><br>
 
 ## 3．よくある質問
