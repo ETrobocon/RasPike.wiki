@@ -3,7 +3,7 @@
 ## 開発環境構築
 セットアップを行うには、以下のページを参照ください。
 
-[RasPike開発環境の手順](RasPike_install.md)
+[RasPike開発環境の手順](RasPike_install)
 
 
 ## API対応表
