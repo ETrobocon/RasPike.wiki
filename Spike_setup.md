@@ -50,7 +50,7 @@ Visual Studio Codeを使う方法は主にSPIKE側のデバッグ用途です。
 1. 画面右下の「コンピュータのファイル：」の中の"raspike_etrobo.py"を右クリックして、「main.pyをデバイスに書き込む」を選んでください。
 ![3-2-3-raspike_etroboの書き込み_Moment(4)](https://user-images.githubusercontent.com/5668197/158629307-551a39c0-b0bb-41e0-93bf-6b89f3ee84af.jpg)
 1. 転送が終わると画面左下のステータスバーに、「デバイスへのコピーが成功しました。」と表示されます。<br>
-※※転送には、少々時間がかかります。ステータスバーに表示されるまでしばらく待ってください。<br>
+※転送には、少々時間がかかります。ステータスバーに表示されるまでしばらく待ってください。<br>
 ![3-2-4-raspike_etroboの書き込み_Moment(5)](https://user-images.githubusercontent.com/5668197/158629333-950cea37-1ca3-47a9-8565-9f9875131ba3.jpg)
 <br><br>
 
