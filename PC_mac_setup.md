@@ -61,7 +61,7 @@ SPIKEに、RasPike用のPythonプログラムを書き込むために、Mu Edito
 
 1. 以下のURLにアクセスしてください。<br>
 https://codewith.mu/
-1. Windows用のインストーラーをダウンロードしてください。<br>
+1. Mac用のインストーラーをダウンロードしてください。<br>
 ※この資料作成時では、ver1.1.1が最新バージョンです。
 <img src="https://user-images.githubusercontent.com/790672/160263529-fa01d9ff-5806-4f31-a854-d12bcf3bb00a.png" width="50%" />
 <br />
