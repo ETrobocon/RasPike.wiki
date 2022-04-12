@@ -11,9 +11,12 @@ Raspberry Pi Imagerを使って、Raspbianのイメージファイルを、micro
 1. 設定ボタン（ギアのマーク）を選択してください。<br>
 ![2-1-2-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159108780-b963e683-560c-4dc6-97d1-cac653632e50.png)
 1. 「Set hostname」をクリックしてホスト名を入力してください。<br>
+ホスト名は、Raspberry Piに接続する際に利用します。記録しておいてください。<br>
 ※この資料では、デフォルトの設定で、説明しています。<br>
 1. ssh接続を有効にするために、「Enable SSH」をクリックしてください。
 1. 「set username and password」をクリックして、設定してください。<br>
+セキュリティを確保するために必ず、usernameと、passwordをデフォルト以外の値に変えてください。<br>
+Raspberry Piに接続する際に利用します。記録しておいてください。<br>
 ※この資料では、デフォルトの設定で、説明しています。<br>
 ![2-1-3-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109200-a1ab4a67-d25e-4a0b-97ca-9c03f1779bdd.jpg)
 1. wifiの設定をするために「Configure wifi」をクリックしてください。<br>
@@ -35,12 +38,14 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 ※wifiの設定をしていない場合や、wifiでの接続が失敗する場合には、PCとRaspberry PiをLANケーブルで接続してください。
 1. PCのコマンドプロンプトを開いてください。
 1. 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
+`ssh 登録したusername@登録したホスト名.local`<br>
+例）username が　piで、ホスト名が raspberrypi の場合<br>
 `ssh pi@raspberrypi.local`<br>
 1. 次のような画面が出た場合には、「C:\Users\ユーザー名¥.ssh\known_hosts」に書き込まれているssh情報が現在のものと一致していないため、該当行を削除するか、ファイル自体を削除する必要があります。特に問題がなければ、削除してください。
 ![2-2-4-ssh接続と基本設定_Moment(4)](https://user-images.githubusercontent.com/5668197/158618503-5bff2239-4c1f-4e6e-a37a-9fec6a04e316.png)
 1. 次のような画面が出た場合には、”Yes”を入力して、Enterキーを押してください。
 ![2-2-2-ssh接続と基本設定_Moment(2)](https://user-images.githubusercontent.com/5668197/158615702-686a111b-cae3-4950-bc2f-884ded7cd88c.jpg)
-1. パスワードを要求されるので、”raspberry”と入力してください。
+1. パスワードを要求されるので、”登録したpassword”を入力してください。
 
 1. 開発に必要なruby をインストールします。<br>
 まずは、apt-get をアップデートします。<br>
@@ -113,7 +118,7 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 `exit`<br>
 1. LANケーブルを抜いて、ssh接続を無線で行います。<br>
 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
-`ssh pi@IPアドレス`<br>
+`ssh 登録したusername@IPアドレス`<br>
 1. 以下のような表示になれば、無線でのssh接続が成功しています。<br>
 ![2-5-2-ssh接続と基本設定_Moment(4)](https://user-images.githubusercontent.com/5668197/159099084-9e81f379-23d5-49ca-a661-487faf92da01.png)
 <br><br>
@@ -123,8 +128,8 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 1. PC画面左下の「スタート」をクリックし「RealVNC」内の「VNC Viewer」をクリックしてください。
 1. 起動したVNC Viewerに、Raspberry PiのIPアドレスを入力して接続します。
 ![2-6-1-VNC接続3_Moment](https://user-images.githubusercontent.com/5668197/158624089-c252fc60-6def-4883-a74f-5a9ceab7f77a.jpg)
-1. Username と password の入力を求められます。<br>
-”Pi” と ”raspberry" をそれぞれ入力してください。<br>
+1. username と password の入力を求められます。<br>
+”登録したusername” と ”登録したpassword" をそれぞれ入力してください。<br>
 ![2-6-2-VNC接続3_Moment(2)](https://user-images.githubusercontent.com/5668197/158624109-ba82a9c6-5275-4007-a677-0f819478ec0d.jpg)
 1. VNC Viewerで接続すると、初期設定画面が表示されますが、OSイメージファイルをmicroSDカードに書き込む際に設定していれば設定する必要がありません。「Cancel」をクリックしてください。<br>
 
