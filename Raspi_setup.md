@@ -15,7 +15,7 @@ Raspberry Pi Imagerを使って、Raspbianのイメージファイルを、micro
 ※この資料では、デフォルトの設定で、説明しています。<br>
 1. ssh接続を有効にするために、「Enable SSH」をクリックしてください。
 1. 「set username and password」をクリックして、設定してください。<br>
-セキュリティを確保するために必ず、usernameと、passwordをデフォルト以外の値に変えてください。<br>
+セキュリティを確保するために、必ずusernameと、passwordをデフォルト以外の値に変えてください。<br>
 Raspberry Piに接続する際に利用します。記録しておいてください。<br>
 ※この資料では、デフォルトの設定で、説明しています。<br>
 ![2-1-3-RaspberryPiOSセットアップ‗RasPiImage](https://user-images.githubusercontent.com/5668197/159109200-a1ab4a67-d25e-4a0b-97ca-9c03f1779bdd.jpg)
@@ -120,7 +120,7 @@ SPIKEとのシリアル通信のために、GPIOの接続を有効にします�
 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
 `ssh 登録したusername@IPアドレス`<br>
 1. 以下のような表示になれば、無線でのssh接続が成功しています。<br>
-![2-5-2-ssh接続と基本設定_Moment(4)](https://user-images.githubusercontent.com/5668197/159099084-9e81f379-23d5-49ca-a661-487faf92da01.png)
+![2-5-2-ssh接続と基本設定_Moment(4)](https://user-images.githubusercontent.com/5668197/162977351-ddda1412-ae15-4e96-8bd6-434d7bae9d9f.png)
 <br><br>
 
 
