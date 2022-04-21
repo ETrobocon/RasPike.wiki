@@ -37,6 +37,8 @@ Raspberry PiとPCをssh接続してRaspberry Piの設定を行います。
 1. Raspberry Piとモバイルバッテリーを給電用ケーブルで接続してください。<br>
 ※wifiの設定をしていない場合や、wifiでの接続が失敗する場合には、PCとRaspberry PiをLANケーブルで接続してください。
 1. PCのコマンドプロンプトを開いてください。
+※Windowsキー＋Rを押し、「ファイル名を指定して実行」を開きます。
+　実行するプログラム名として"cmd"を入力し、コマンドプロンプトを開いてください。
 1. 次のコマンドを入力して、PCからRaspberry Piにssh接続します。<br>
 `ssh 登録したusername@登録したホスト名.local`<br>
 例）username が　piで、ホスト名が raspberrypi の場合<br>
