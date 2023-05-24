@@ -34,7 +34,16 @@ https://www.realvnc.com/en/connect/download/viewer/
 SPIKEのファームウェアを最新にするために、SPIKEアプリをインストールします。
 
 1. 以下のURLにアクセスしてください。<br>
-https://education.lego.com/ja-jp/downloads/spike-app/software
+
+  注意：RasPikeは最新のSPIKE アプリ（3.x.x)では動作しません。必ず下記のlegacyアプリサイトよりSPIKE App2を使用してください。
+
+https://education.lego.com/en-us/downloads/spike-legacy-app/software
+
+もしSPIKE App3に更新してしまった場合には
+https://afrel.co.jp/product/spike/technology-spike/basic/software-basic/54122/
+を参考にSPIKE App2へのダウングレードを行なってください。
+
+
 1. Windows用のインストーラーをダウンロードしてください。<br>
 SPIKEアプリには、MicroSoftStoreアプリと、ダウンロード版のアプリの2種類があります。<br>
 アプリのバージョンを固定するために、ダウンロード版をお勧めします。<br>
