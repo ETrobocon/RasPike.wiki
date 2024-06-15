@@ -41,4 +41,4 @@ Raspberry Pi OSのバージョンは、Debian version: 11 (Bullseye)32bit版を�
 13. 以下のメッセージが表示されたらOSの書込みは終了です。PCから、microSDカードを取り出してください。
 ![書き込み完了](https://github.com/ETrobocon/RasPike/assets/27123966/c956e2c2-0ec3-4c7a-a206-9244de47707e)
 
-### ・PCとRaspberry Piの接続（[Raspberry Pi環境構築](Connect_pc_raspi)）
+### ・[PCとRaspberry Piの接続](Connect_pc_raspi)
