@@ -1,7 +1,7 @@
 # RasPikeの開発環境セットアップの手順
 
 ## １．開発環境の物理的構成
-　RasPikeの構成は以下のようになっており、PC、RaspberryPi、SPIKEによって成り立っています。<br>
+　RasPikeの構成は以下のようになっており、PC、Raspberry Pi、SPIKEによって成り立っています。<br>
 　それぞれの開発環境の構築が必要です。
 ![RasPike構成](https://user-images.githubusercontent.com/5668197/158397962-09574f8a-19c1-41c0-b276-e1f98f1c406d.png)
 
@@ -10,7 +10,7 @@
 
 ## 2．全体の流れ
 1. PC側に必要なソフトウェアをインストールします。（[Windows環境構築](PC_win10_setup)  / [Mac環境構築](PC_mac_setup)）
-1. RaspberryPi側の環境を構築します。（[Raspberry Pi環境構築](Raspi_setup)）
+1. Raspberry Pi側の環境を構築します。（[Raspberry Pi環境構築](Raspi_setup)）
 1. SPIKE側の環境を構築します。（[SPIKE環境構築](spike_setup)）
 1. Raspberry Piと、SPIKEを接続させます。（[Raspberry PiとSPIKEの接続](connect_raspi_spike)）
 1. 動作確認します。（[動作確認](RasPike_check)）
