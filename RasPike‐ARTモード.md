@@ -13,7 +13,7 @@ RasPike-ARTモードはSPIKE側にSPIKE-RTで作られた受信ソフトウェ�
 現在はRasPikeのRasPike-ARTブランチで公開していますが、そのうちこちらをデフォルトにしたいと考えています。
 
 
-＃構成
+＃ 構成
 
 RasPike-ARTモードでの構成は以下のようになります。RasPikeで従来使っていたDポートのシリアル線は不要になり、USBだけで通信が完結します。
 
@@ -21,7 +21,7 @@ RasPike-ARTモードでの構成は以下のようになります。RasPikeで�
 
 そのため、A-Fポートが全て使えます。
 
-＃使い方
+＃ 使い方
 
 ## RaspberryPiのOS
 
@@ -146,7 +146,7 @@ EV3に関するAPI（モーターとかセンサー、ブロックに関する�
 [WARN] RasPike-ART does not support EV3 API(addr = 128)
 ```
 
-のようなprint文が出ます。
+のようなprint文が出ます（APIによってはこれが出ず、無効な値が帰る場合もあります)。
 ASP3の関数は使用できます。
 
 # その他
