@@ -1,3 +1,5 @@
+**2024/6/30現在、本モードは開発中です。動作の保証はしていません。**
+
 # RasPike-ARTモード
 
 RasPike-ARTモードはSPIKE側にSPIKE-RTで作られた受信ソフトウェア[RasPike-ART](https://github.com/ytoi/RasPike-ART)を利用するモードです。
