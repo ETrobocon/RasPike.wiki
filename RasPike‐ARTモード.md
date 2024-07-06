@@ -149,6 +149,22 @@ EV3に関するAPI（モーターとかセンサー、ブロックに関する�
 のようなprint文が出ます（APIによってはこれが出ず、無効な値が帰る場合もあります)。
 ASP3の関数は使用できます。
 
+# RasPike-ARTの更新
+
+RasPike-ARTが更新される場合があります。
+その場合、以下のようにして更新をしてください。
+(今sdk/workspaceにいるとします)
+
+```
+cd ../../
+git submodule update --remote 
+cd sdk/workspace
+make clean_art
+make clean
+```
+
+RasPike-ARTが更新された場合、spikeのバイナリも更新されていることがあるため、SPIKEのプログラムの更新を行なってください。
+
 # その他
 
 まだASP3に組み込んでの動作確認が不十分なので、確認して何かあればissueをあげてもらえると助かります。
