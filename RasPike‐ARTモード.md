@@ -19,6 +19,8 @@ RasPike-ARTモードはSPIKE側にSPIKE-RTで作られた受信ソフトウェ�
 
 RasPike-ARTモードでの構成は以下のようになります。RasPikeで従来使っていたDポートのシリアル線は不要になり、USBだけで通信が完結します。
 
+**注意！）USBケーブルは充電専用のケーブルでは動作しません。通信ができるUSBケーブルを使う必要があります。**
+
 ![RasPike-ART structure](https://github.com/ETrobocon/RasPike/assets/790672/09cb78a3-5d7c-4723-8979-ddf6c4c2d7a1)
 
 そのため、A-Fポートが全て使えます。
