@@ -47,8 +47,8 @@ git submodule update --init --recursive
 SPIKEヘの書き込みにはpythonを使うため、その環境をセットアップします。
 
 ```
-cd RasPike/sdk/workspace
-make setup_spike_env
+cd sdk/workspace
+make -f ../common/Makefile.raspike-art setup_spike_env
 ```
 
 ちょっと時間がかかりますが、これでRasPike-ART/toolsにpythonの仮想環境が作成されます。同時にUSBで通信するのに必要な環境を持ってきます。
@@ -62,7 +62,7 @@ https://afrel.co.jp/product/spike/technology-spike/basic/software-basic/54122/�
 
 この状態で、
 ```
-make update_spike
+make -f ../common/Makefile.raspike-art update_spike
 ```
 
 と打ち込みます。
@@ -77,7 +77,6 @@ Finished
 
 のような表示が出たら書き込み終了です。
 この作業はSPIKE側のプログラムが更新された場合に毎回行う必要があります。
-（現在はSPIKE側のプログラムのバージョン情報が分かりませんが、次回のバージョンアップでSPIKE側のプログラムのバージョンが取れる予定です）
 
 ## RaspberryPi側のプログラムのコンパイル
 
