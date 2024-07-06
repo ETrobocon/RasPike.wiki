@@ -39,7 +39,6 @@ git clone https://github.com/ETrobocon/RasPike.git
 cd RasPike
 git checkout RasPike-ART
 git submodule update --init --recursive
-cd RasPike
 ```
 
 ## SPIKEへのプログラム書き込み
