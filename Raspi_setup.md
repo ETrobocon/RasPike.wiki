@@ -33,12 +33,16 @@ Raspberry Pi OSのバージョンは、Debian version: 11 (Bullseye)32bit版を�
 9. 「ロケール設定をする」をクリックして、お住まいの地域を選択してください。\
     また、キーボードレイアウトは、使用中のキーボードに合わせて設定して下さい。\
     ![ロケール設定](https://github.com/ETrobocon/RasPike/assets/27123966/13282c92-3e11-4269-83e9-250d08b336b4)
-10. 「保存」をクリックして、設定を保存してください。\
-11. 「設定」が終わったら、「はい」をクリックして下さい。
+10. SSHでの接続を有効にするために、[サービス]タブの「SSHを有効化する」にチェックを入れ、「パスワード認証を使う」を選択して下さい。\
+    <img width="542" alt="Raspberry_Pi_Imager_1.8.5_ssh_enable" src="https://github.com/user-attachments/assets/40811efd-6fd2-4e82-9d20-8c5ac7f7ce5f">  
+
+11. 「保存」をクリックして、設定を保存してください。\
+    <img width="542" alt="Raspberry_Pi_Imager_1 8 5_save_settings" src="https://github.com/user-attachments/assets/a837298a-b972-4cb0-821a-a9bb31b7428c">
+12. 「設定」が終わったら、「はい」をクリックして下さい。\
 ![OSイメージの書き込み開始](https://github.com/ETrobocon/RasPike/assets/27123966/9d2ce412-5f2c-4ced-afdd-7fa0109a2999)
-12. 必要な設定が完了し、問題なければ、「はい」をクリックして、OSの書き込みを開始して下さい。\
+13. 必要な設定が完了し、問題なければ、「はい」をクリックして、OSの書き込みを開始して下さい。\
 ![最終警告](https://github.com/ETrobocon/RasPike/assets/27123966/8dcc631d-fb00-43cd-9390-944e4117f442)
-13. 以下のメッセージが表示されたらOSの書込みは終了です。PCから、microSDカードを取り出してください。
+14. 以下のメッセージが表示されたらOSの書込みは終了です。PCから、microSDカードを取り出してください。
 ![書き込み完了](https://github.com/ETrobocon/RasPike/assets/27123966/c956e2c2-0ec3-4c7a-a206-9244de47707e)
 
 ### ・[PCとRaspberry Piの接続](Connect_pc_raspi)
