@@ -60,7 +60,7 @@ make -f ../common/Makefile.raspike-art setup_spike_env
 ### SPIKEへの書き込み
 
 SPIKEの電源を落としてUSBを抜き、Bluetoothボタンを押したまま再度差し込みます。ボタンがカラフルに変化するまで押し続けます。これがDFUモードに入った状態です。
-https://afrel.co.jp/product/spike/technology-spike/basic/software-basic/54122/　の「Connect your Hub in Update Mode」の説明も参考にしてください。
+[https://afrel.co.jp/product/spike/technology-spike/basic/software-basic/54122/](https://afrel.co.jp/product/spike/technology-spike/basic/software-basic/54122/)　の「Connect your Hub in Update Mode」の説明も参考にしてください。
 
 この状態で、
 ```
@@ -132,15 +132,15 @@ ctrl+cでプログラムを停止します。その後SPIKEのセンターボタ
 再度やる場合はSPIKEのON->RasPiのプログラム実行
 
 の順でやります。この順がずれたり、他の機器をUSBで繋いでいる場合には接続がうまくいかないことがあります。
-（この辺りの制限はhttps://github.com/ytoi/RasPike-ARTの「通信用のAPI」を参照ください）
+（この辺りの制限は[https://github.com/ytoi/RasPike-ART](https://github.com/ytoi/RasPike-ART)の「通信用のAPI」を参照ください）
 
 # APIの対応
 
 SPIKE-RTのAPIがほぼ使えます。
-https://spike-rt.github.io/spike-rt/en/html/index.html
+[https://spike-rt.github.io/spike-rt/en/html/index.html](https://spike-rt.github.io/spike-rt/en/html/index.html)
 
 制限などは下記を参照して下さい。
-https://github.com/ytoi/RasPike-ART
+[https://github.com/ytoi/RasPike-ART](https://github.com/ytoi/RasPike-ART)
 
 EV3に関するAPI（モーターとかセンサー、ブロックに関するもの）は使えません。使用した場合は
 
